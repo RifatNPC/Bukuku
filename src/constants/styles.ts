@@ -1,13 +1,12 @@
 import { StyleSheet } from "react-native";
 
-// External styling: semua aturan style dipisah dari file komponen
 export const styles = StyleSheet.create({
   container: {
     flex: 1,
     backgroundColor: "#f1f5f9",
   },
   content: {
-    padding: 20, // paddingTop 56 dihapus karena sekarang sudah ada header Stack
+    padding: 20,
   },
   header: {
     flexDirection: "row",
@@ -105,7 +104,6 @@ export const styles = StyleSheet.create({
     marginLeft: 8,
   },
 
-  // ===== Tambahan Modul 2 =====
   emptyText: {
     fontSize: 14,
     color: "#64748b",
@@ -173,5 +171,47 @@ export const styles = StyleSheet.create({
     color: "#64748b",
     fontSize: 16,
     fontWeight: "bold",
+  },
+
+  secondaryButton: {
+    flexDirection: "row",
+    justifyContent: "center",
+    alignItems: "center",
+    borderWidth: 2,
+    borderColor: "#2563eb",
+    padding: 12,
+    borderRadius: 10,
+    marginBottom: 10,
+  },
+  secondaryButtonText: {
+    color: "#2563eb",
+    fontSize: 16,
+    fontWeight: "bold",
+    marginLeft: 8,
+  },
+  searchRow: {
+    flexDirection: "row",
+    alignItems: "flex-start",
+  },
+  searchInput: {
+    flex: 1,
+    marginRight: 8,
+  },
+  addSmallButton: {
+    alignSelf: "flex-start",
+    backgroundColor: "#2563eb",
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 10,
+  },
+  addSmallButtonText: {
+    color: "#ffffff",
+    fontSize: 12,
+    fontWeight: "bold",
+  },
+  yearText: {
+    fontSize: 12,
+    color: "#64748b",
+    marginBottom: 8,
   },
 });
