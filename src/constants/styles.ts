@@ -214,4 +214,33 @@ export const styles = StyleSheet.create({
     color: "#64748b",
     marginBottom: 8,
   },
+
+  welcomeText: {
+    fontSize: 14,
+    color: "#475569",
+    marginBottom: 12,
+  },
+  infoText: {
+    color: "#16a34a",
+    marginBottom: 12,
+  },
+  linkText: {
+    color: "#2563eb",
+    textAlign: "center",
+    marginTop: 12,
+    fontWeight: "600",
+  },
+  buttonDisabled: {
+    opacity: 0.6,
+  },
+  loadingOverlay: {
+    position: "absolute",
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: "#ffffff",
+    alignItems: "center",
+    justifyContent: "center",
+  },
 });
